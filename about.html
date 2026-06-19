@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation with colour */
+        nav {
+            background-color: #2c3e50;
+            padding: 18px;
+            margin-bottom: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+            text-decoration: underline;
+        }
+
+        /* Main section styling */
+        section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 26px;
+        }
+
+        p {
+            margin-bottom: 18px;
+            font-size: 17px;
+            color: #34495e;
+            line-height: 1.7;
+        }
+
+        /* Image styling */
+        .about-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 6px;
+            border: 3px solid #ddd;
+        }
+
+        /* 3 Vertical Lines (from earlier request) */
+        .lines-container {
+            display: flex;
+            gap: 30px;
+            height: 250px;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .line-1 {
+            width: 4px;
+            height: 120px;
+            background-color: #007bff;
+            border-radius: 2px;
+        }
+        .line-2 {
+            width: 4px;
+            height: 180px;
+            background-color: #28a745;
+            border-radius: 2px;
+        }
+        .line-3 {
+            width: 4px;
+            height: 220px;
+            background-color: #dc3545;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- About Us Section -->
+    <section>
+        <h2>About This Project</h2>
+
+        <p>
+        This project aims to create a web-based marketplace where students can
+        advertise and promote the services they provide. The platform allows users
+        to explore different student-run businesses and connect with service providers.
+        </p>
+
+        <!-- Added picture link -->
+        <img 
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d" 
+            alt="Student business marketplace" 
+            class="about-image"
+            width="400">
+
+        <p>
+        The website is developed using HTML and focuses on creating a clear structure,
+        easy navigation, and an organised layout for users.
+        </p>
+    </section>
+
+</body>
+</html>

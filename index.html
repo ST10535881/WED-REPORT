@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Services Marketplace</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation menu with colour */
+        nav {
+            background-color: #2c3e50; /* Dark blue-grey background */
+            padding: 18px;
+            margin-bottom: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: #ecf0f1; /* Light white text */
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #f39c12; /* Orange highlight on hover */
+            text-decoration: underline;
+        }
+
+        /* Main content styling with colours */
+        .content-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            background-color: #f8f9fa; /* Light grey background */
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2980b9; /* Blue heading colour */
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        p {
+            margin-bottom: 18px;
+            font-size: 17px;
+            color: #34495e; /* Dark grey text */
+            line-height: 1.7;
+        }
+
+        .highlight-text {
+            font-weight: bold;
+            color: #27ae60; /* Green colour */
+            text-align: center;
+            font-size: 20px;
+            margin-top: 25px;
+        }
+
+        /* Image styling */
+        .marketplace-image, .tutoring-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 6px;
+            border: 3px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content-container">
+        <h1>Welcome to the Student Services Marketplace</h1>
+
+        <p>
+            The Student Services Marketplace is an online platform created to help students promote their services and small businesses. Many students offer services such as tutoring, hair styling, nail services, and product sales but struggle to reach more customers.
+        </p>
+
+        <!-- ✅ Added Tutoring Picture here -->
+        <img 
+            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+            alt="Student tutoring session" 
+            class="tutoring-image">
+
+        <p>
+            This website helps connect students with potential customers in a simple and user-friendly way. It also supports student entrepreneurship and helps students showcase their talents and skills.
+        </p>
+
+        <p class="highlight-text">Students working together</p>
+    </div>
+
+</body>
+</html>
